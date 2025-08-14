@@ -2,7 +2,6 @@ const express = require('express');
 const cors = require('cors');
 const app = express();
 const pendientesRoutes = require('./routes/pendientes');
-const port = process.env.PORT || 3001;
 
 
 
@@ -13,9 +12,6 @@ app.use(express.json());
 app.use('/pendientes', pendientesRoutes);
 
 app.listen(3001, () => {
-  console.log('Servidor corriendo en http://localhost:3001');
+  console.log('Servidor corriendo en http://192.168.1.20:3001');
 });
 
-app.listen(port, () => {
-  console.log(`Servidor corriendo en puerto ${port}`);
-});
